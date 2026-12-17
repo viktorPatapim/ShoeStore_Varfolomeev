@@ -1,0 +1,76 @@
+﻿<Window x:Class="рпит_4_курс.AddEditTovarWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:рпит_4_курс"
+        mc:Ignorable="d"
+        Title="Добавление/редактирование товара" Height="750" Width="400">
+    <Grid>
+        
+        <StackPanel Width="400" Height="50" VerticalAlignment="Top" Background="#7FFF00" Margin="0,0,0,10">
+            <TextBlock Text="Управление товаром" FontSize="20" FontFamily="Times New Roman"
+               HorizontalAlignment="Center" Margin="0,12"/>
+        </StackPanel>
+        
+        <StackPanel Width="350" Margin="0,50,0,0">
+
+            <TextBlock Text="Фото товара" FontFamily="Times New Roman" Margin="5"/>
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <Image x:Name="ProductImage" Width="120"
+                       Source="/Images/picture.png"/>
+                <StackPanel Margin="10,0,0,0" VerticalAlignment="Center">
+                    <Button x:Name="SelectImageBtn" Content="Выбрать изображение" Background="#00FA9A" FontFamily="Times New Roman"
+                            Width="150" Height="25" Click="SelectImageBtn_Click"/>
+                    <TextBlock x:Name="FileNameTB" Foreground="Gray" FontSize="11" Margin="0,5,0,0"
+                               Text="Путь к файлу"/>
+                </StackPanel>
+            </StackPanel>
+
+            <TextBlock Text="Тип товара" FontFamily="Times New Roman" Margin="5"/>
+            <ComboBox x:Name="TypeCB" Height="25"  SelectedValuePath="ID_type" DisplayMemberPath="Type" SelectedValue="{Binding ID_type}"/>
+
+            <TextBlock Text="Категория товара" FontFamily="Times New Roman" Margin="5"/>
+            <ComboBox x:Name="CategoryCB" Height="25" 
+                      SelectedValuePath="ID_category" DisplayMemberPath="Category"
+                      SelectedValue="{Binding ID_category}"/>
+
+            <TextBlock Text="Описание товара" FontFamily="Times New Roman" Margin="5"/>
+            <TextBox x:Name="DescriptionTB" Height="50" 
+                     TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
+                     Text="{Binding Description}"/>
+
+            <TextBlock Text="Производитель товара" FontFamily="Times New Roman" Margin="5"/>
+            <ComboBox x:Name="ManufacturerCB" Height="25" 
+                      SelectedValuePath="ID_manuf" DisplayMemberPath="Manufacturer"
+                      SelectedValue="{Binding ID_manuf}"/>
+
+            <TextBlock Text="Поставщик товара" FontFamily="Times New Roman" Margin="5"/>
+            <ComboBox x:Name="SupplierCB" Height="25" 
+                      SelectedValuePath="ID_sup" DisplayMemberPath="Supplier"
+                      SelectedValue="{Binding ID_sup}"/>
+
+            <TextBlock Text="Цена товара" FontFamily="Times New Roman" Margin="5"/>
+            <TextBox x:Name="PriceTB" Height="25" 
+                     PreviewTextInput="PriceTB_PreviewTextInput"
+                     Text="{Binding Price, StringFormat={}{0:N2}}"/>
+
+            <TextBlock Text="Единица измерения товара" FontFamily="Times New Roman" Margin="5"/>
+            <TextBox x:Name="UnitTB" Height="25" Margin="5" Text="{Binding Unit}"/>
+
+            <TextBlock Text="Количество товара на складе" FontFamily="Times New Roman" Margin="5"/>
+            <TextBox x:Name="StorageTB" Height="25" 
+                     PreviewTextInput="StorageTB_PreviewTextInput"
+                     Text="{Binding StorageQuan}"/>
+
+            <TextBlock Text="Действующая скидка" FontFamily="Times New Roman" Margin="5"/>
+            <TextBox x:Name="DiscountTB" Height="25" 
+                     PreviewTextInput="DiscountTB_PreviewTextInput"
+                     Text="{Binding Discount}"/>
+
+            <Button Content="Сохранить данные" Background="#00FA9A" FontFamily="Times New Roman"
+                    Width="200" Height="35" HorizontalAlignment="Center"
+                    Margin="0,15,0,5" Click="SaveBtn_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

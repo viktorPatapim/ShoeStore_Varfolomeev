@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="610af6b4e2a340a68d8a61c296d4c95e" Name="Diagram1">
+        <EntityTypeShape EntityType="vrf4курсModel.Categories" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.Employees" Width="1.5" PointX="0.75" PointY="12.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.Manufacturers" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.Orders" Width="1.5" PointX="3" PointY="13.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.OrderStruct" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.PvZ" Width="1.5" PointX="0.75" PointY="21" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.Roles" Width="1.5" PointX="1.5" PointY="18.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.ShoeType" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.Suppliers" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="vrf4курсModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <AssociationConnector Association="vrf4курсModel.FK_Product_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="vrf4курсModel.FK_Employees_Roles1" ManuallyRouted="false" />
+        <AssociationConnector Association="vrf4курсModel.FK_Orders_Employees1" ManuallyRouted="false" />
+        <AssociationConnector Association="vrf4курсModel.FK_Product_Manufacturers" ManuallyRouted="false" />
+        <AssociationConnector Association="vrf4курсModel.FK_Orders_PvZ" ManuallyRouted="false" />
+        <AssociationConnector Association="vrf4курсModel.FK_OrderStruct_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="vrf4курсModel.FK_OrderStruct_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="vrf4курсModel.FK_Product_ShoeType" ManuallyRouted="false" />
+        <AssociationConnector Association="vrf4курсModel.FK_Product_Suppliers" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
